@@ -1,7 +1,7 @@
 import requests
 
 API_KEY = "f56746c09d2dbf026fcba962ed70df81"
-
+from config import API_KEY
 def get_weather(city: str) -> str:
     url = "https://api.openweathermap.org/data/2.5/weather"
 

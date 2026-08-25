@@ -5,6 +5,8 @@ from api import get_weather, get_rate
 
 data = {"notes": [], "expenses": []}
 TOKEN = "8861069162:AAHJLCsWgNYfTE7iSzPeKaPL4IyBcLPcEIo"
+from config import TOKEN
+data = {"notes": [], "expenses": []}
 def save_data():
     with open("data.json", "w") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
