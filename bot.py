@@ -22,7 +22,7 @@ data = {"notes": ["Купить молоко", "Учить Python"], "expenses":
 
 async def notes_cmd(update, context):
   if data["notes"] == " ":
-    reply_text("Заметок пока нет.")
+    await update.message.reply_text("Заметок пока нет.")
   else:
     lines = [f"{i}. {note}" for i, note in enumerate(data["notes"], 1)]
     text = "\n".join(lines)
