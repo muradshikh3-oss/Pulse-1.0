@@ -16,7 +16,7 @@ pip install -r requirements.txt
 #### Лицензия — MIT
 python main.py
 
-бейджи:
+### Список доступных команд бота:
 /start — приветствие
 /note текст — добавить заметку
 /notes — показать все заметки
